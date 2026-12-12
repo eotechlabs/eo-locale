@@ -1,0 +1,12 @@
+{
+  "moduleFileExtensions": ["tsx", "ts", "js"],
+  "testEnvironment": "jsdom",
+  "testEnvironmentOptions": {
+    "customExportConditions": ["node", "node-addons"]
+  },
+  "transform": {
+    "^.+\\.tsx?$": "ts-jest"
+  },
+  "rootDir": "..",
+  "testMatch": ["<rootDir>/src/**/__tests__/**/*.test.(ts|tsx|js)"]
+}

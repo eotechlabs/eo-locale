@@ -503,6 +503,7 @@ __metadata:
   resolution: "@eo-locale/preact@workspace:packages/preact"
   dependencies:
     "@eo-locale/core": ^1.8.0
+    jest-environment-jsdom: ^29.3.1
     preact: ^10.11.3
   peerDependencies:
     preact: ^10.1.1
